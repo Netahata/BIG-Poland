@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIG Poland – Parki Handlowe w Całej Polsce</title>
+    <meta name="description" content="BIG Poland – nowoczesne parki handlowe strategicznie zlokalizowane w całej Polsce. Ponad 1000 marek, miliony odwiedzających.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Custom cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" id="header">
+        <div class="header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__big">BIG</span><span class="logo__poland"> Poland</span>
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="o-nas.html" class="nav__link">O nas</a>
+                <a href="centra.html" class="nav__link">Centra</a>
+                <a href="index.html#najemcy" class="nav__link">Wynajem</a>
+                <a href="aktualnosci.html" class="nav__link">Aktualności</a>
+            </nav>
+            <div class="header__actions">
+                <a href="kontakt.html" class="btn btn--red">Kontakt</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===================== HERO ===================== -->
+        <section class="hero">
+            <div class="hero__content reveal-left">
+                <h1 class="hero__heading">
+                    <span class="text-red">BIG Poland</span> – Parki&nbsp;Handlowe<br>w Całej Polsce
+                </h1>
+                <p class="hero__subtext">jest częścią międzynarodowej grupy BIG Shopping Centers, rozwijającej i zarządzającej nowoczesnymi parkami handlowymi w Polsce.</p>
+                <div class="hero__stats">
+                    <div class="stat-item">
+                        <span class="stat-item__value">1000+</span>
+                        <span class="stat-item__label">Marek w BIG</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-item__value">Miliony</span>
+                        <span class="stat-item__label">Odwiedzających</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-item__value">10</span>
+                        <span class="stat-item__label">Centrów</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__image-wrap reveal-right">
+                <img src="../brain/6be52c64-96c0-4eb3-b94e-9d62aeff0db4/hero_big_poland_aerial_1773154719425.png" alt="BIG Poland – Galeria" class="hero__img parallax-img">
+            </div>
+        </section>
+
+        <!-- ===================== NASZE LOKALIZACJE ===================== -->
+        <section class="locations reveal-up" id="lokalizacje">
+            <div class="section-container">
+                <div class="locations__header">
+                    <h2 class="section-heading" style="margin-bottom:0"><span class="text-white">Nasze </span><span class="text-red">Lokalizacje</span></h2>
+                    <p class="locations__intro">Odkryj nasze 10 w pełni skomercjalizowanych parków handlowych o łącznej powierzchni najmu blisko 200&nbsp;000 m²</p>
+                </div>
+                <div class="locations__body">
+                    <!-- LEFT: Location cards -->
+                    <div class="locations__list">
+                        <ul class="city-cards" id="cityList">
+                            <li class="city-card active" data-city="gorzow" data-voiv="lubuskie">
+                                <div class="city-card__content">
+                                    <div class="city-card__top">
+                                        <h3 class="city-card__name"><span class="text-red">BIG</span> Gorzów</h3>
+                                        <span class="city-card__arrow">↗</span>
+                                    </div>
+                                    <div class="city-card__details">
+                                        <p><span>Powierzchnia</span> 25&nbsp;000 m²</p>
+                                        <p><span>Adres</span> Jedwabnicza 2/4, 66-400 Gorzów Wielkopolski</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="city-card" data-city="lubin" data-voiv="dolnoslaskie">
+                                <div class="city-card__content">
+                                    <div class="city-card__top">
+                                        <h3 class="city-card__name"><span class="text-red">BIG</span> Lubin</h3>
+                                        <span class="city-card__arrow">↗</span>
+                                    </div>
+                                    <div class="city-card__details">
+                                        <p><span>Powierzchnia</span> 13&nbsp;300 m²</p>
+                                        <p><span>Adres</span> ul. Paderewskiego 101, 59-300 Lubin</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="city-card" data-city="andrychow" data-voiv="malopolskie">
+                                <div class="city-card__content">
+                                    <div class="city-card__top">
+                                        <h3 class="city-card__name"><span class="text-red">BIG</span> Andrychów</h3>
+                                        <span class="city-card__arrow">↗</span>
+                                    </div>
+                                    <div class="city-card__details">
+                                        <p><span>Powierzchnia</span> 24&nbsp;000 m²</p>
+                                        <p><span>Adres</span> ul. Krakowska 146 E, 34-120 Andrychów</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="city-card" data-city="ostroda" data-voiv="warminsko-mazurskie">
+                                <div class="city-card__content">
+                                    <div class="city-card__top">
+                                        <h3 class="city-card__name"><span class="text-red">BIG</span> Ostróda</h3>
+                                        <span class="city-card__arrow">↗</span>
+                                    </div>
+                                    <div class="city-card__details">
+                                        <p><span>Powierzchnia</span> 25&nbsp;000 m²</p>
+                                        <p><span>Adres</span> Górka 16, 14-100 Ostróda</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- RIGHT: SVG Poland Map -->
+                    <div class="locations__map">
+                        <svg class="poland-map-svg" viewBox="0 0 560 480" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                            </defs>
+
+                            <!-- Voivodeship fills (highlighted on active) -->
+                            <path class="voiv" data-voiv="zachodniopomorskie" d="M12,6 L45,6 L110,6 L132,28 L155,58 L163,74 L152,86 L138,100 L121,126 L95,146 L80,154 L38,151 L16,146 L0,118 L0,58 Z"/>
+                            <path class="voiv" data-voiv="pomorskie" d="M110,6 L195,6 L240,6 L282,8 L338,12 L362,28 L348,52 L330,64 L308,78 L288,90 L268,94 L248,90 L226,86 L200,80 L182,64 L163,74 L155,58 L132,28 Z"/>
+                            <path class="voiv" data-voiv="warminsko-mazurskie" d="M282,8 L338,12 L382,14 L422,18 L462,36 L508,58 L530,76 L536,102 L528,130 L515,152 L494,162 L470,168 L450,170 L430,165 L407,158 L386,150 L368,144 L348,140 L333,148 L313,142 L296,130 L288,108 L288,90 L308,78 L330,64 L348,52 L362,28 Z"/>
+                            <path class="voiv" data-voiv="podlaskie" d="M348,140 L368,144 L386,150 L407,158 L430,165 L450,170 L470,168 L490,178 L510,196 L520,218 L516,240 L506,260 L492,278 L476,290 L460,300 L445,310 L430,320 L416,310 L400,296 L385,282 L370,272 L356,262 L342,278 L328,274 L312,268 L296,272 L278,268 L265,278 L252,290 L240,278 L236,258 L240,238 L250,225 L265,214 L278,204 L280,188 L274,172 L268,162 L256,168 L249,176 L250,155 L258,142 L270,152 L285,140 L296,130 L313,142 L333,148 Z"/>
+                            <path class="voiv" data-voiv="lubuskie" d="M0,118 L16,146 L38,151 L80,154 L95,146 L121,126 L134,132 L128,158 L114,182 L78,198 L44,194 L20,184 L6,164 Z"/>
+                            <path class="voiv" data-voiv="wielkopolskie" d="M80,154 L95,146 L121,126 L138,100 L152,86 L170,92 L192,100 L216,108 L236,118 L250,132 L254,152 L249,176 L256,168 L268,162 L274,172 L280,188 L278,204 L265,214 L250,225 L240,238 L236,258 L228,268 L214,272 L200,260 L186,248 L185,230 L190,212 L200,198 L212,190 L225,184 L236,175 L236,155 L225,148 L208,144 L190,148 L172,152 L158,165 L148,178 L138,195 L118,198 L114,182 L128,158 L134,132 Z"/>
+                            <path class="voiv" data-voiv="kujawsko-pomorskie" d="M182,64 L200,80 L226,86 L248,90 L268,94 L288,90 L288,108 L296,130 L285,140 L270,152 L258,142 L250,155 L249,176 L256,168 L236,175 L225,184 L212,190 L200,198 L190,212 L185,230 L172,225 L160,220 L148,215 L138,210 L136,195 L148,178 L158,165 L172,152 L190,148 L208,144 L225,148 L236,155 L236,175 L249,176 L254,152 L250,132 L236,118 L216,108 L192,100 L170,92 L163,74 Z"/>
+                            <path class="voiv" data-voiv="mazowieckie" d="M258,142 L270,152 L285,140 L296,130 L313,142 L333,148 L348,140 L368,144 L386,150 L400,160 L414,174 L420,194 L416,216 L406,236 L390,250 L374,262 L358,270 L342,278 L328,274 L312,268 L296,272 L278,268 L265,278 L252,290 L240,278 L236,258 L240,238 L250,225 L265,214 L278,204 L280,188 L274,172 L268,162 L256,168 L249,176 L250,155 Z"/>
+                            <path class="voiv" data-voiv="lodzkie" d="M138,210 L148,215 L160,220 L172,225 L185,230 L186,248 L200,260 L214,272 L222,285 L220,300 L212,312 L200,320 L186,322 L172,318 L158,308 L148,295 L142,280 L140,264 L144,248 L148,232 Z"/>
+                            <path class="voiv" data-voiv="dolnoslaskie" d="M6,164 L20,184 L44,194 L78,198 L114,182 L118,198 L138,195 L136,195 L148,215 L138,210 L148,232 L144,248 L140,264 L142,280 L130,290 L115,300 L98,305 L80,300 L62,288 L44,272 L30,254 L18,234 L10,214 Z"/>
+                            <path class="voiv" data-voiv="opolskie" d="M148,295 L158,308 L172,318 L186,322 L200,320 L212,312 L220,300 L222,285 L230,275 L244,270 L252,280 L252,295 L248,312 L238,328 L224,338 L208,342 L192,340 L178,332 L164,320 L154,308 Z"/>
+                            <path class="voiv" data-voiv="slaskie" d="M222,285 L236,258 L240,278 L252,290 L265,278 L278,268 L296,272 L312,268 L318,280 L316,298 L308,315 L295,328 L280,338 L265,345 L250,348 L236,344 L222,336 L210,325 L205,310 L208,295 L220,285 Z"/>
+                            <path class="voiv" data-voiv="swietokrzyskie" d="M252,290 L265,278 L278,268 L296,272 L312,268 L318,280 L318,298 L318,315 L310,328 L296,338 L280,340 L268,335 L258,325 L252,310 Z"/>
+                            <path class="voiv" data-voiv="lubelskie" d="M358,270 L374,262 L390,250 L406,236 L416,216 L420,194 L425,210 L428,228 L446,238 L468,240 L488,230 L506,220 L510,240 L510,260 L505,280 L494,296 L480,308 L464,318 L448,326 L434,332 L420,326 L408,312 L394,298 L380,286 L368,276 Z"/>
+                            <path class="voiv" data-voiv="malopolskie" d="M280,338 L295,328 L308,315 L316,298 L318,300 L328,312 L342,322 L355,335 L365,350 L372,368 L368,386 L355,398 L338,405 L320,408 L302,404 L288,396 L276,382 L268,368 L265,350 L268,335 Z"/>
+                            <path class="voiv" data-voiv="podkarpackie" d="M355,335 L368,322 L380,310 L394,298 L408,312 L420,326 L434,332 L448,326 L464,318 L475,330 L480,348 L472,368 L458,382 L440,392 L420,398 L400,400 L382,396 L368,386 L372,368 L365,350 Z"/>
+
+                            <!-- Poland outer border stroke -->
+                            <path class="poland-outline" d="M12,6 L110,6 L282,8 L338,12 L382,14 L422,18 L462,36 L508,58 L530,76 L536,102 L528,130 L515,152 L494,162 L470,168 L450,170 L430,165 L407,158 L386,150 L368,144 L348,140 L333,148 L313,142 L296,130 L288,108 L288,90 L308,78 L330,64 L348,52 L362,28 L338,12 M282,8 L240,6 L195,6 L110,6 M362,28 L338,12 M530,76 L536,102 M515,152 L494,162 M470,168 L450,170 L430,165 M407,158 L386,150 L368,144 L348,140 M506,260 L510,240 L510,220 L490,205 L470,198 L450,195 L430,192 M506,260 L505,280 L494,296 L480,308 L464,318 L448,326 L434,332 L420,326 L408,312 L394,298 L380,286 L368,276 L356,262 L342,278 L328,274 L312,268 L296,272 L278,268 L265,278 L252,290 L240,278 L236,258 L228,268 L214,272 L222,285 L222,300 L212,312 L200,320 L186,322 L172,318 L158,308 L148,295 L142,280 L140,264 L144,248 L148,232 L148,215 L138,210 L136,195 L138,195 L118,198 L78,198 L44,194 L20,184 L6,164 L0,118 L0,58 L12,6 M448,326 L464,318 L475,330 L480,348 L472,368 L458,382 L440,392 L420,398 L400,400 L382,396 L368,386 L355,398 L338,405 L320,408 L302,404 L288,396 L276,382 L268,368 L265,350 L268,335 L265,345 L250,348 L236,344 L222,336 L210,325 L208,295 L210,282 L222,285"/>
+
+                            <!-- City dots -->
+                            <g class="map-city" data-city="gorzow">
+                                <circle cx="76" cy="174" r="10" fill="rgba(239,49,42,0.25)" class="city-pulse"/>
+                                <circle cx="76" cy="174" r="6" fill="#EF312A"/>
+                                <circle cx="76" cy="174" r="3" fill="#fff"/>
+                            </g>
+                            <g class="map-city" data-city="lubin">
+                                <circle cx="128" cy="270" r="10" fill="rgba(239,49,42,0.25)" class="city-pulse"/>
+                                <circle cx="128" cy="270" r="6" fill="#EF312A"/>
+                                <circle cx="128" cy="270" r="3" fill="#fff"/>
+                            </g>
+                            <g class="map-city" data-city="andrychow">
+                                <circle cx="290" cy="398" r="10" fill="rgba(239,49,42,0.25)" class="city-pulse"/>
+                                <circle cx="290" cy="398" r="6" fill="#EF312A"/>
+                                <circle cx="290" cy="398" r="3" fill="#fff"/>
+                            </g>
+                            <g class="map-city" data-city="ostroda">
+                                <circle cx="337" cy="96" r="10" fill="rgba(239,49,42,0.25)" class="city-pulse"/>
+                                <circle cx="337" cy="96" r="6" fill="#EF312A"/>
+                                <circle cx="337" cy="96" r="3" fill="#fff"/>
+                            </g>
+
+                            <!-- Active city pin marker (moved by JS) -->
+                            <g class="map-pin-marker active-pin" id="activePin" transform="translate(76,158)">
+                                <path d="M0,0 C-12,-12 -20,-28 -20,-36 C-20,-47 -11,-56 0,-56 C11,-56 20,-47 20,-36 C20,-28 12,-12 0,0 Z" fill="white"/>
+                                <circle cx="0" cy="-36" r="8" fill="#EF312A"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== WYRÓŻNIONY CENTRA ===================== -->
+        <section class="centers reveal-up" id="centra">
+            <div class="section-container">
+                <div class="section-header-row">
+                    <h2 class="section-heading"><span class="text-white">Wyróżniony </span><span class="text-red">Centra</span></h2>
+                    <a href="centra.html" class="link-arrow">Wszystkie projekty <span class="arr">→</span></a>
+                </div>
+                <div class="centers__grid">
+                    <a href="#" class="center-card">
+                        <div class="center-card__img-wrap">
+                            <img src="../brain/6be52c64-96c0-4eb3-b94e-9d62aeff0db4/center_gorzow_photo_1773154833979.png" alt="BIG Gorzów" loading="lazy">
+                        </div>
+                        <div class="center-card__info">
+                            <h3>BIG Gorzów</h3>
+                            <div class="center-card__meta">
+                                <span>23 000 m² GLA</span>
+                                <span>Gorzów Wlkp.</span>
+                            </div>
+                            <span class="link-arrow small">Dowiedz się więcej <span class="arr">→</span></span>
+                        </div>
+                    </a>
+                    <a href="#" class="center-card">
+                        <div class="center-card__img-wrap">
+                            <img src="../brain/6be52c64-96c0-4eb3-b94e-9d62aeff0db4/center_lubin_1773149277630.png" alt="BIG Lubin" loading="lazy">
+                        </div>
+                        <div class="center-card__info">
+                            <h3>BIG Lubin</h3>
+                            <div class="center-card__meta">
+                                <span>18 000 m² GLA</span>
+                                <span>Lubin</span>
+                            </div>
+                            <span class="link-arrow small">Dowiedz się więcej <span class="arr">→</span></span>
+                        </div>
+                    </a>
+                    <a href="#" class="center-card">
+                        <div class="center-card__img-wrap">
+                            <img src="../brain/6be52c64-96c0-4eb3-b94e-9d62aeff0db4/center_gorzow_1773148991410.png" alt="BIG Ostróda" loading="lazy">
+                        </div>
+                        <div class="center-card__info">
+                            <h3>BIG Ostróda</h3>
+                            <div class="center-card__meta">
+                                <span>15 000 m² GLA</span>
+                                <span>Ostróda</span>
+                            </div>
+                            <span class="link-arrow small">Dowiedz się więcej <span class="arr">→</span></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== O NAS ===================== -->
+        <section class="about-section reveal-up">
+            <div class="about-section__bg-wrap parallax-bg">
+                <img src="../brain/6be52c64-96c0-4eb3-b94e-9d62aeff0db4/hero_big_poland_aerial_1773154719425.png" alt="O nas" class="about-section__bg-img">
+                <div class="about-section__overlay"></div>
+            </div>
+            <div class="section-container about-section__content">
+                <h2 class="section-heading"><span class="text-red">O </span><span class="text-white">Nas</span></h2>
+                <div class="about-section__logo-large">BIG Poland</div>
+                <p class="about-section__text">Jesteśmy częścią grupy BIG Europe, europejskiego lidera w branży nowoczesnych parków handlowych. Dostarczamy strategicznie zlokalizowane, atrakcyjne centra handlowe zarówno dla najemców, jak i klientów.</p>
+                <a href="o-nas.html" class="btn btn--red mt-8">Więcej o nas</a>
+            </div>
+        </section>
+
+        <!-- ===================== DLA NAJEMCÓW ===================== -->
+        <section class="tenants reveal-up" id="najemcy">
+            <div class="section-container">
+                <h2 class="section-heading"><span class="text-red">Dla </span><span class="text-white">Najemców</span></h2>
+                <p class="section-sub">Powierzchnie dopasowane do Twoich potrzeb</p>
+                <div class="tenants__grid">
+                    <div class="tenant-card">
+                        <div class="tenant-card__size">80–200 m²</div>
+                        <h4 class="tenant-card__title">Kompaktowe</h4>
+                        <div class="tenant-card__tags">
+                            <span class="tag">Telekomunikacja</span>
+                            <span class="tag">Gastronomia</span>
+                            <span class="tag">Usługi</span>
+                        </div>
+                        <a href="kontakt.html" class="btn btn--red btn--sm">Dowiedz się więcej</a>
+                    </div>
+                    <div class="tenant-card">
+                        <div class="tenant-card__size">200–800 m²</div>
+                        <h4 class="tenant-card__title">Standardowe</h4>
+                        <div class="tenant-card__tags">
+                            <span class="tag">Moda</span>
+                            <span class="tag">Zdrowie i uroda</span>
+                            <span class="tag">Sport</span>
+                        </div>
+                        <a href="kontakt.html" class="btn btn--red btn--sm">Dowiedz się więcej</a>
+                    </div>
+                    <div class="tenant-card">
+                        <div class="tenant-card__size">1000+ m²</div>
+                        <h4 class="tenant-card__title">Wielkopowierzchniowe</h4>
+                        <div class="tenant-card__tags">
+                            <span class="tag">Dyskont</span>
+                            <span class="tag">Elektronika</span>
+                            <span class="tag">Market budowlany</span>
+                        </div>
+                        <a href="kontakt.html" class="btn btn--red btn--sm">Dowiedz się więcej</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ===================== MARKI ===================== -->
+        <section class="brands reveal-up" id="marki">
+            <div class="section-container">
+                <h2 class="section-heading"><span class="text-red">Marki </span><span class="text-white">w BIG Poland</span></h2>
+            </div>
+            <div class="brands__ticker-wrap">
+                <div class="brands__ticker" id="brandsTicker">
+                    <div class="brands__ticker-track">
+                        <!-- H&M -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="32" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="38">H&amp;M</text>
+                            </svg>
+                        </span>
+                        <!-- Decathlon -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 220 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="1">DECATHLON</text>
+                            </svg>
+                        </span>
+                        <!-- Rossmann -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="1">ROSSMANN</text>
+                            </svg>
+                        </span>
+                        <!-- Douglas -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 170 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Georgia,serif" font-weight="700" font-size="26" letter-spacing="2">DOUGLAS</text>
+                            </svg>
+                        </span>
+                        <!-- Reserved -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 190 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="900" font-size="24" letter-spacing="4">RESERVED</text>
+                            </svg>
+                        </span>
+                        <!-- Pepco -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 130 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28" letter-spacing="2">PEPCO</text>
+                            </svg>
+                        </span>
+                        <!-- Spar -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="2">SPAR</text>
+                            </svg>
+                        </span>
+                        <!-- KiK -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="30" letter-spacing="1">KiK</text>
+                            </svg>
+                        </span>
+                        <!-- ITAKA -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 130 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="3">ITAKA</text>
+                            </svg>
+                        </span>
+                        <!-- MARTES -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="2">MARTES</text>
+                            </svg>
+                        </span>
+                        <!-- Duplicate set for seamless scroll -->
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="32" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="38">H&amp;M</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 220 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="1">DECATHLON</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="1">ROSSMANN</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 170 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Georgia,serif" font-weight="700" font-size="26" letter-spacing="2">DOUGLAS</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 190 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="900" font-size="24" letter-spacing="4">RESERVED</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 130 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="28" letter-spacing="2">PEPCO</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="2">SPAR</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="30" letter-spacing="1">KiK</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 130 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="3">ITAKA</text>
+                            </svg>
+                        </span>
+                        <span class="brand-logo">
+                            <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" letter-spacing="2">MARTES</text>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== AKTUALNOŚCI ===================== -->
+        <section class="news reveal-up" id="aktualnosci">
+            <div class="section-container">
+                <div class="section-header-row">
+                    <h2 class="section-heading"><span class="text-red">Aktualności </span><span class="text-white">i Wydarzenia</span></h2>
+                    <a href="aktualnosci.html" class="link-arrow">Wszystkie artykuły <span class="arr">→</span></a>
+                </div>
+                <div class="news__grid">
+                    <a href="#" class="news-card news-card--featured">
+                        <div class="news-card__img-wrap">
+                            <img src="../brain/6be52c64-96c0-4eb3-b94e-9d62aeff0db4/news_card_photo_1_1773154880989.png" alt="Nowe Sklepy" loading="lazy">
+                        </div>
+                        <div class="news-card__body">
+                            <span class="news-tag">Otwarcie</span>
+                            <h3 class="news-card__title">Nowe Sklepy Otwierają Się W BIG Gorzów</h3>
+                            <p class="news-card__excerpt">Zapraszamy na wielkie otwarcie nowych sklepów w galerii BIG Gorzów. Nowi najemcy już czekają na odwiedzających.</p>
+                            <span class="news-card__date">10 marca 2026</span>
+                        </div>
+                    </a>
+                    <div class="news__side-col">
+                        <a href="#" class="news-card news-card--small">
+                            <div class="news-card__body">
+                                <span class="news-tag">Trendy</span>
+                                <h3 class="news-card__title">Trend w Handlu: Czego Oczekują Klienci Nowoczesnych Parkow Handlowych?</h3>
+                                <span class="news-card__date">5 marca 2026</span>
+                            </div>
+                        </a>
+                        <a href="#" class="news-card news-card--small">
+                            <div class="news-card__body">
+                                <span class="news-tag">Inwestycje</span>
+                                <h3 class="news-card__title">Szanowne Wydarzenie Odbywa Się W BIG Gorzów</h3>
+                                <span class="news-card__date">1 marca 2026</span>
+                            </div>
+                        </a>
+                        <a href="#" class="news-card news-card--small">
+                            <div class="news-card__body">
+                                <span class="news-tag">Projekt</span>
+                                <h3 class="news-card__title">BIG Lubin Staje Się 3 Nową Marką w Nieruchomościach Handlowych</h3>
+                                <span class="news-card__date">24 lutego 2026</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <!-- Pagination dots -->
+                <div class="pagination-dots">
+                    <span class="dot dot--active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== NEWSLETTER ===================== -->
+        <section class="newsletter reveal-up">
+            <div class="section-container newsletter__inner">
+                <div class="newsletter__text">
+                    <h3>Bądź na bieżąco z naszymi<br>inwestycjami</h3>
+                    <p>Zapisz się do newslettera i otrzymuj aktualności prosto do skrzynki.</p>
+                </div>
+                <form class="newsletter__form" id="newsletterForm">
+                    <input type="email" class="newsletter__input" placeholder="Twój adres e-mail" required>
+                    <button type="submit" class="btn btn--red">Zapisz się</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="section-container footer__inner">
+            <div class="footer__brand">
+                <p class="logo"><span class="logo__big">BIG</span><span class="logo__poland"> Poland</span></p>
+                <p class="footer__desc">Nowoczesne parki handlowe w całej Polsce. Część grupy BIG Europe.</p>
+            </div>
+            <div class="footer__nav-group">
+                <div class="footer__nav-col">
+                    <strong>Centra</strong>
+                    <a href="centra.html">BIG Gorzów</a>
+                    <a href="centra.html">BIG Lubin</a>
+                    <a href="centra.html">BIG Ostróda</a>
+                    <a href="centra.html">Wszystkie centra</a>
+                </div>
+                <div class="footer__nav-col">
+                    <strong>Firma</strong>
+                    <a href="o-nas.html">O nas</a>
+                    <a href="aktualnosci.html">Aktualności</a>
+                    <a href="kontakt.html">Kontakt</a>
+                </div>
+            </div>
+            <div class="footer__social">
+                <strong>Obserwuj nas</strong>
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="#" class="social-btn" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#000"></polygon></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="section-container footer__bottom-inner">
+                <p class="footer__copy">© 2026 BIG Poland. Wszelkie prawa zastrzeżone.</p>
+                <div class="footer__legal">
+                    <a href="#">Polityka prywatności</a>
+                    <a href="#">Regulamin</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
